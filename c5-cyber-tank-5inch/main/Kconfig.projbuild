@@ -1,0 +1,9 @@
+menu "Cyber Aquarium 5-inch tank"
+config TANK5_MADCTL
+    hex "ILI9806G landscape memory access control"
+    range 0x00 0xff
+    default 0x60
+config TANK5_COLOR_TEST
+    bool "Show color bars at boot"
+    default n
+endmenu

@@ -1,0 +1,26 @@
+menu "Cyber Aquarium feeder pod"
+config AQUA_POD_SPI_MHZ
+    int "ST7789 SPI clock in MHz"
+    range 10 40
+    default 40
+config AQUA_POD_Y_OFFSET
+    int "ST7789 vertical RAM offset"
+    range 0 24
+    default 0
+config AQUA_POD_MADCTL
+    hex "ST7789 MADCTL"
+    range 0x00 0xff
+    default 0x00
+config AQUA_POD_TOUCH_FLIP
+    int "Rotate touch coordinates 180 degrees (0/1)"
+    range 0 1
+    default 0
+config AQUA_POD_IMU_TURNS
+    int "Mounting orientation: clockwise quarter turns of the IMU"
+    range 0 3
+    default 0
+config AQUA_POD_IMU_FLIP
+    int "IMU facing the back: flip Y/Z (0/1)"
+    range 0 1
+    default 0
+endmenu

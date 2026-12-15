@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+set(IDF_TARGET esp32c5)
+set(EXTRA_COMPONENT_DIRS "../aqua-proto")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(c5_feeder_pod)

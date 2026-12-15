@@ -1,0 +1,46 @@
+# Local pairing material and private exports
+.aqua-pair*
+.d3-pair*
+aqua_pair.h
+firmware-local/
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+.env
+.env.*
+!.env.example
+
+# ESP-IDF builds and machine-specific settings
+build/
+build-*/
+cmake-build-*/
+sdkconfig
+sdkconfig.old
+sdkconfig.*.old
+managed_components/
+compile_commands.json
+*.elf
+*.map
+*.bin
+!/c5-feeder-pod/main/reef.bin
+*.uf2
+*.hex
+*.zip
+*.tar.gz
+*.log
+*.jsonl
+*.pcap*
+*.raw
+*.rgb565
+
+# Editor, test and OS files
+.vscode/
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.trash/

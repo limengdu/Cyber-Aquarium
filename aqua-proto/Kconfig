@@ -1,0 +1,17 @@
+menu "Cyber Aquarium link"
+config AQUA_COUNTRY
+    string "Wi-Fi country code"
+    default "CN"
+choice AQUA_CHANNEL_CHOICE
+    prompt "5GHz home channel"
+    default AQUA_CH149
+config AQUA_CH149
+    bool "CH149"
+config AQUA_CH36
+    bool "CH36"
+endchoice
+config AQUA_CHANNEL
+    int
+    default 149 if AQUA_CH149
+    default 36 if AQUA_CH36
+endmenu
